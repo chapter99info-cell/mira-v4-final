@@ -117,28 +117,30 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onBookNow }) => {
             />
           </button>
           
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-2 sm:gap-3">
             <a 
               href={brandConfig.bookingUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className={`hidden md:inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-[10px] font-bold uppercase tracking-widest transition-all ${
+              className={`inline-flex items-center gap-2 px-3 sm:px-5 py-2.5 rounded-full text-sm font-bold uppercase tracking-wide transition-all ${
                 isScrolled 
                   ? 'bg-primary text-white hover:bg-sage shadow-md' 
                   : 'bg-white text-primary hover:bg-white/90 shadow'
               }`}
             >
               <Calendar size={13} className="text-[#C5A059]" />
-              <span>Book Now / จองคิว</span>
+              <span className="sm:hidden">Book</span>
+              <span className="hidden sm:inline">Book Now / จองคิว</span>
             </a>
             <a 
               href={brandConfig.bookingUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-5 py-2.5 bg-[#C5A059] text-white hover:bg-opacity-95 rounded-full text-[10px] font-bold uppercase tracking-widest transition-all shadow-md"
+              className="inline-flex items-center gap-2 px-3 sm:px-5 py-2.5 bg-[#C5A059] text-white hover:bg-opacity-95 rounded-full text-sm font-bold uppercase tracking-wide transition-all shadow-md"
             >
               <Gift size={13} />
-              <span>Buy Gift Voucher / บัตรของขวัญ</span>
+              <span className="sm:hidden">Gift</span>
+              <span className="hidden sm:inline">Buy Gift Voucher / บัตรของขวัญ</span>
             </a>
           </div>
         </div>
@@ -629,7 +631,7 @@ export const LandingPage: React.FC<LandingPageProps> = ({ onBookNow }) => {
                 </div>
                 <div className="flex flex-col">
                   <p className="text-[10px] font-bold uppercase tracking-widest text-white/40">Call for Booking</p>
-                  <a href={`tel:${brandConfig.phone.replace(/\s+/g, '')}`} className="text-3xl font-serif font-bold text-secondary hover:text-white transition-colors tracking-tight">
+                  <a href={`tel:${brandConfig.phone.replace(/\s+/g, '')}`} className="text-2xl sm:text-3xl font-serif font-bold text-secondary hover:text-white transition-colors tracking-tight break-all">
                     {brandConfig.phone}
                   </a>
                 </div>
